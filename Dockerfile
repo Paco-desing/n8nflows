@@ -1,5 +1,5 @@
 # Usa la imagen oficial mas reciente de n8n como base
-from n8nio/n8n:lateest
+from n8nio/n8n:latest
 
 # Cambia temporalmente al usuario root para ejecutar comandos con permisos elevados 
 USER root
